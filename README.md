@@ -103,11 +103,17 @@ and the next picture is also a tcl script which has the script of the entire phy
 
 <img width="795" height="650" alt="Screenshot from 2025-10-25 20-08-25" src="https://github.com/user-attachments/assets/13c9feed-c081-4b8c-8346-1f22765dce97" />
 
-Since we want only floor planning and placement , we have updated the tcl script shown firstly and also make 4 new tcl script which are sourced into this . The 4 new tcl scripts are uploaded above for reference. The core and die area dimension are also part of this tcl file
+Since we want only floor planning and placement , we have updated the tcl script shown firstly
+
+these are the site rows
 
 
 <img width="1920" height="923" alt="Screenshot from 2025-10-25 21-43-16" src="https://github.com/user-attachments/assets/a04a6c0c-1c63-425b-bda6-36a2d1860dff" />
 
+If we zoom into the standard cell rows ,we see that each of these unit cells is called a site
+
 <img width="1920" height="923" alt="Screenshot from 2025-10-25 21-43-08" src="https://github.com/user-attachments/assets/498cb55c-80d0-479f-b093-45d02549c7fe" />
+
+By zooming into the core boundary we see the tapcells
 
 <img width="1920" height="923" alt="Screenshot from 2025-10-25 21-43-57" src="https://github.com/user-attachments/assets/23e4a3c0-82a1-4f6b-8e1b-1fb5589b335c" />
